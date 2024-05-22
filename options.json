@@ -8,10 +8,8 @@
     "exclude": [],
     "order": [
       "2nd-Page.md",
-      "3rd-page.md",
       "Nested:-Home.md",
-      "test.md",
-      null
+      "test.md"
     ]
   },
   "separator": ":-",

@@ -7,10 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "test.md",
-      "3rd-page.md",
-      "Home.md",
-      "2nd-Page.md"
+      "Home.md"
     ]
   },
   "separator": ":-",

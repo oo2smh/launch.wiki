@@ -7,8 +7,8 @@
   "rules": {
     "exclude": [],
     "order": [
+      "3rd_page.md",
       "2nd-Page.md",
-      "Nested:-Home.md",
       "test.md"
     ]
   },
